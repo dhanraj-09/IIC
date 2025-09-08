@@ -1,0 +1,18 @@
+.Profile-info{
+    display: flex;
+    align-items: center;
+    border : 1px solid black;
+    width : 80%;
+    height : 35vh;
+    border-radius : 1.5rem;
+    padding : 1rem;
+    margin : auto;
+}
+
+.Profile-pic{
+    border : 1px solid black;
+    border-radius : 50%;
+    height : 60%;
+    width :  15%;
+    margin-left : 10%;
+}
